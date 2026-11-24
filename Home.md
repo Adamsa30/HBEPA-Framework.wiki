@@ -2,8 +2,8 @@
 
 Welcome to the official documentation hub for the **HBEPA Framework (Governance Suite v6.0)**—an open-source public policy proposal and technical reference architecture exploring voluntary, auditable remote workforce retention.
 
-* **Zenodo Open-Access Archive (DOI):** https://zenodo.org
-* **Main Code & Policy Repository:** https://github.com
+* **Zenodo Open-Access Archive (DOI):** https://zenodo.org/records/24278485
+* **Main Code & Policy Repository:** https://github.com/Adamsa30/HBEPA-Framework
 
 ---
 
